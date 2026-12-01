@@ -1,0 +1,151 @@
+/* ============================================================
+   Sacos personalizados
+   ============================================================ */
+
+.bags {
+  background:
+    radial-gradient(900px 480px at 92% 6%, rgba(21, 101, 224, 0.22), transparent 60%),
+    var(--navy-900);
+}
+
+.bags__inner {
+  display: grid;
+  gap: 2.8rem;
+  align-items: center;
+}
+
+.bags__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--sky-400);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 1.2rem;
+}
+
+.bags__title {
+  font-size: clamp(1.8rem, 4.4vw, 2.7rem);
+  font-weight: 800;
+  color: var(--white);
+  max-width: 18ch;
+}
+
+.bags__subtitle {
+  margin-top: 0.9rem;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.bags__benefits {
+  margin-top: 1.6rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bags__benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  font-size: 0.98rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.bags__benefits svg {
+  color: var(--green-500);
+  flex-shrink: 0;
+  margin-top: 0.24rem;
+}
+
+.bags__cta-row {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+
+.bags__support {
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.62);
+}
+
+.bags__support strong {
+  color: var(--yellow-400);
+  font-family: var(--font-display);
+}
+
+/* Visual */
+
+.bags__visual {
+  position: relative;
+  display: grid;
+  gap: 1rem;
+}
+
+.bags__media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--shadow-lg);
+}
+
+.bags__media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.bags__media--main img {
+  aspect-ratio: 4 / 3;
+}
+
+.bags__media--secondary img {
+  aspect-ratio: 1 / 1;
+}
+
+.bags__note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.8rem;
+  color: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 0.7rem 0.9rem;
+}
+
+.bags__note svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--sky-400);
+}
+
+@media (min-width: 640px) {
+  .bags__visual {
+    grid-template-columns: 1.4fr 1fr;
+  }
+
+  .bags__media--secondary {
+    transform: translateY(-1.2rem);
+  }
+
+  .bags__note {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (min-width: 980px) {
+  .bags__inner {
+    grid-template-columns: 1fr 1.05fr;
+    gap: 3.5rem;
+  }
+}

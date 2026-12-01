@@ -1,0 +1,427 @@
+/* ============================================================
+   MJ INKTECH — Estilos base, variáveis e utilitários
+   ============================================================ */
+
+:root {
+  /* Institucional */
+  --navy-950: #04091a;
+  --navy-900: #081226;
+  --navy-850: #0a1730;
+  --navy-800: #0c1c3d;
+  --navy-700: #122a5c;
+  --blue-700: #0e4fb8;
+  --blue-600: #1565e0;
+  --blue-500: #2f80ed;
+  --blue-400: #5a9bff;
+  --sky-400: #38bdf8;
+
+  /* Cores do logótipo (detalhes estratégicos) */
+  --red-600: #d22b2b;
+  --red-500: #e5484d;
+  --green-500: #2bb673;
+  --yellow-400: #f9c440;
+  --orange-400: #f58a3c;
+  --cyan-500: #00aeef;
+
+  /* Campanha de Natal */
+  --xmas-red-950: #2a070b;
+  --xmas-red-900: #3d0a0e;
+  --xmas-red-800: #57101a;
+  --xmas-red-700: #7a1119;
+  --xmas-red-600: #a3121c;
+  --xmas-green-900: #081f12;
+  --xmas-green-800: #0c2a18;
+  --xmas-green-700: #14532d;
+  --gold-600: #b8912b;
+  --gold-500: #d4af37;
+  --gold-400: #e9c767;
+  --gold-300: #f5e3b3;
+
+  /* Neutros */
+  --ink-900: #0d1526;
+  --ink-700: #2e3a4e;
+  --ink-500: #5a6b84;
+  --ink-300: #9aa8bd;
+  --paper-50: #f6f8fc;
+  --paper-100: #ecf1f8;
+  --paper-200: #dde6f3;
+  --white: #ffffff;
+
+  /* WhatsApp */
+  --wa-500: #25d366;
+  --wa-600: #1eb75a;
+  --wa-700: #128c7e;
+
+  /* Tipografia */
+  --font-display: 'Sora', 'Inter', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-script: 'Great Vibes', cursive;
+
+  /* Raios e sombras */
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --shadow-sm: 0 2px 10px rgba(8, 18, 38, 0.08);
+  --shadow-md: 0 12px 32px -12px rgba(8, 18, 38, 0.22);
+  --shadow-lg: 0 28px 64px -20px rgba(8, 18, 38, 0.35);
+  --shadow-blue: 0 18px 40px -14px rgba(21, 101, 224, 0.45);
+  --shadow-gold: 0 16px 42px -14px rgba(212, 175, 55, 0.5);
+
+  --container: 1180px;
+}
+
+/* ---------- Reset ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--ink-900);
+  background-color: var(--navy-950);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img,
+svg,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  margin: 0;
+  font-family: var(--font-display);
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font: inherit;
+  border: none;
+  background: none;
+  cursor: pointer;
+  color: inherit;
+}
+
+::selection {
+  background: var(--blue-600);
+  color: var(--white);
+}
+
+/* ---------- Layout ---------- */
+
+.container {
+  width: min(100% - 2.5rem, var(--container));
+  margin-inline: auto;
+}
+
+section[id] {
+  scroll-margin-top: 84px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 200;
+  background: var(--blue-600);
+  color: var(--white);
+  padding: 0.75rem 1.25rem;
+  border-radius: 0 0 var(--radius-sm) 0;
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 0;
+}
+
+/* ---------- Secções ---------- */
+
+.section {
+  padding: clamp(4rem, 8vw, 6.5rem) 0;
+  position: relative;
+}
+
+.section--light {
+  background: var(--paper-50);
+  color: var(--ink-900);
+}
+
+.section--dark {
+  background: var(--navy-900);
+  color: var(--white);
+}
+
+.section-header {
+  max-width: 720px;
+  margin-bottom: clamp(2.25rem, 5vw, 3.5rem);
+}
+
+.section-header--center {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.section-header__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 1.1rem;
+}
+
+.section-header--light .section-header__kicker {
+  background: rgba(21, 101, 224, 0.1);
+  color: var(--blue-600);
+}
+
+.section-header--dark .section-header__kicker {
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--sky-400);
+}
+
+.section-header__title {
+  font-size: clamp(1.75rem, 4.2vw, 2.6rem);
+  font-weight: 800;
+}
+
+.section-header--light .section-header__title {
+  color: var(--ink-900);
+}
+
+.section-header--dark .section-header__title {
+  color: var(--white);
+}
+
+.section-header__subtitle {
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  color: var(--ink-500);
+}
+
+.section-header--dark .section-header__subtitle {
+  color: rgba(255, 255, 255, 0.68);
+}
+
+/* ---------- Botões ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  line-height: 1;
+  padding: 0.95rem 1.55rem;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  text-decoration: none;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.btn:focus-visible {
+  outline: 3px solid rgba(47, 128, 237, 0.55);
+  outline-offset: 2px;
+}
+
+.btn:active {
+  transform: translateY(1px);
+}
+
+.btn--sm {
+  padding: 0.62rem 1.1rem;
+  font-size: 0.86rem;
+}
+
+.btn--lg {
+  padding: 1.1rem 1.9rem;
+  font-size: 1.02rem;
+}
+
+.btn--primary {
+  background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+  color: var(--white);
+  box-shadow: var(--shadow-blue);
+}
+
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 48px -14px rgba(21, 101, 224, 0.6);
+}
+
+.btn--wa {
+  background: linear-gradient(135deg, var(--wa-500), var(--wa-700));
+  color: var(--white);
+  box-shadow: 0 14px 32px -12px rgba(37, 211, 102, 0.55);
+}
+
+.btn--wa:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 22px 44px -12px rgba(37, 211, 102, 0.65);
+}
+
+.btn--gold {
+  background: linear-gradient(135deg, var(--gold-400), var(--gold-600));
+  color: #3a2606;
+  box-shadow: var(--shadow-gold);
+}
+
+.btn--gold:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 24px 52px -12px rgba(212, 175, 55, 0.65);
+}
+
+.btn--ghost {
+  border-color: rgba(255, 255, 255, 0.28);
+  color: var(--white);
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(6px);
+}
+
+.btn--ghost:hover {
+  border-color: rgba(255, 255, 255, 0.55);
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.btn--outline {
+  border-color: rgba(21, 101, 224, 0.4);
+  color: var(--blue-600);
+  background: transparent;
+}
+
+.btn--outline:hover {
+  background: rgba(21, 101, 224, 0.08);
+  transform: translateY(-2px);
+}
+
+/* ---------- Botão flutuante de WhatsApp ---------- */
+
+.wa-float {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 120;
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--white);
+  background: linear-gradient(135deg, var(--wa-500), var(--wa-700));
+  box-shadow: 0 14px 34px -8px rgba(37, 211, 102, 0.65);
+  transition: transform 0.2s ease;
+}
+
+.wa-float:hover {
+  transform: translateY(-3px) scale(1.04);
+}
+
+.wa-float:focus-visible {
+  outline: 3px solid rgba(37, 211, 102, 0.6);
+  outline-offset: 3px;
+}
+
+.wa-float__ring {
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  border: 2px solid rgba(37, 211, 102, 0.65);
+  animation: wa-ring 2.4s ease-out infinite;
+}
+
+@keyframes wa-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(1.65);
+    opacity: 0;
+  }
+}
+
+.wa-float__tooltip {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  translate: 0 -50%;
+  background: var(--navy-900);
+  color: var(--white);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.5rem 0.85rem;
+  border-radius: 10px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+  box-shadow: var(--shadow-md);
+}
+
+.wa-float:hover .wa-float__tooltip {
+  opacity: 1;
+}
+
+/* ---------- Acessibilidade ---------- */
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

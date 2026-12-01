@@ -1,0 +1,120 @@
+/* ============================================================
+   Editoração e produção de livros
+   ============================================================ */
+
+.books {
+  background:
+    radial-gradient(820px 460px at 4% 100%, rgba(47, 128, 237, 0.16), transparent 58%),
+    var(--navy-850);
+}
+
+.books__inner {
+  display: grid;
+  gap: 2.8rem;
+  align-items: center;
+}
+
+.books__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--yellow-400);
+  background: rgba(249, 196, 64, 0.09);
+  border: 1px solid rgba(249, 196, 64, 0.3);
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 1.2rem;
+}
+
+.books__title {
+  font-size: clamp(1.8rem, 4.4vw, 2.6rem);
+  font-weight: 800;
+  color: var(--white);
+  max-width: 20ch;
+}
+
+.books__text {
+  margin-top: 1rem;
+  font-size: 1.04rem;
+  color: rgba(255, 255, 255, 0.72);
+  max-width: 52ch;
+}
+
+.books__list {
+  margin-top: 1.6rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+@media (min-width: 560px) {
+  .books__list {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.books__list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  font-size: 0.94rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.books__list svg {
+  color: var(--yellow-400);
+  flex-shrink: 0;
+  margin-top: 0.24rem;
+}
+
+.books__pricing {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  margin-top: 1.8rem;
+  font-size: 0.92rem;
+  color: rgba(255, 255, 255, 0.72);
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 14px;
+  padding: 0.95rem 1.1rem;
+  max-width: 56ch;
+}
+
+.books__pricing svg {
+  color: var(--sky-400);
+  flex-shrink: 0;
+  margin-top: 0.18rem;
+}
+
+.books__cta {
+  margin-top: 1.4rem;
+}
+
+.books__media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--shadow-lg);
+}
+
+.books__media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+@media (min-width: 960px) {
+  .books__inner {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3.5rem;
+  }
+
+  .books__media {
+    order: -1;
+  }
+}

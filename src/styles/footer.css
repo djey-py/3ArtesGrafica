@@ -1,0 +1,151 @@
+/* ============================================================
+   Footer
+   ============================================================ */
+
+.footer {
+  background:
+    radial-gradient(760px 380px at 90% 0%, rgba(21, 101, 224, 0.16), transparent 60%),
+    var(--navy-950);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  color: var(--white);
+  padding-top: clamp(2.8rem, 6vw, 4rem);
+}
+
+.footer__grid {
+  display: grid;
+  gap: 2.2rem;
+}
+
+.footer__brand .mj-logo {
+  height: 44px;
+}
+
+.footer__tagline {
+  margin-top: 0.9rem;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.footer__disclaimer {
+  margin-top: 1rem;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.45);
+  max-width: 40ch;
+}
+
+.footer__heading {
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sky-400);
+  margin-bottom: 1rem;
+}
+
+.footer__links {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+}
+
+.footer__links a {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.68);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer__links a:hover {
+  color: var(--white);
+}
+
+.footer__contacts {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.footer__contact {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: rgba(255, 255, 255, 0.68);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.footer__contact:hover {
+  color: var(--white);
+}
+
+.footer__contact svg {
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+  color: var(--sky-400);
+}
+
+.footer__contact--wa {
+  color: #b8f5cf;
+}
+
+.footer__contact--wa svg {
+  color: var(--wa-500);
+}
+
+.footer__wa {
+  margin-top: 1.2rem;
+}
+
+.footer__bottom {
+  margin-top: clamp(2.2rem, 5vw, 3.2rem);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1.3rem 0;
+}
+
+.footer__bottom-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.footer__bottom p {
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.footer__bottom strong {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.footer__top {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: rgba(255, 255, 255, 0.65);
+  text-decoration: none;
+}
+
+.footer__top:hover {
+  color: var(--white);
+}
+
+@media (min-width: 700px) {
+  .footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+}
+
+@media (min-width: 1040px) {
+  .footer__grid {
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+  }
+}

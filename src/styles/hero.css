@@ -1,0 +1,312 @@
+/* ============================================================
+   Hero
+   ============================================================ */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(1100px 640px at 78% 12%, rgba(21, 101, 224, 0.32), transparent 60%),
+    radial-gradient(900px 520px at 8% 88%, rgba(18, 42, 92, 0.55), transparent 62%),
+    linear-gradient(168deg, var(--navy-950) 0%, var(--navy-900) 45%, var(--navy-850) 100%);
+  color: var(--white);
+  padding: 8.5rem 0 0;
+}
+
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.hero__blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.5;
+}
+
+.hero__blob--blue {
+  width: 420px;
+  height: 420px;
+  top: -120px;
+  right: -80px;
+  background: rgba(47, 128, 237, 0.42);
+}
+
+.hero__blob--red {
+  width: 300px;
+  height: 300px;
+  bottom: 12%;
+  left: -110px;
+  background: rgba(210, 43, 43, 0.28);
+}
+
+.hero__blob--green {
+  width: 260px;
+  height: 260px;
+  bottom: -80px;
+  right: 18%;
+  background: rgba(43, 182, 115, 0.2);
+}
+
+.hero__dots {
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(rgba(255, 255, 255, 0.13) 1px, transparent 1.6px);
+  background-size: 26px 26px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent 65%);
+  -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.7), transparent 65%);
+}
+
+.hero__inner {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 3rem;
+  align-items: center;
+  padding-bottom: clamp(3.5rem, 7vw, 5.5rem);
+}
+
+.hero__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--sky-400);
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  padding: 0.5rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 1.4rem;
+}
+
+.hero__title {
+  font-size: clamp(2.15rem, 5.6vw, 3.6rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  max-width: 15ch;
+}
+
+.hero__title-highlight {
+  display: block;
+  background: linear-gradient(92deg, var(--sky-400) 0%, var(--blue-400) 45%, var(--yellow-400) 110%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero__text {
+  margin-top: 1.3rem;
+  font-size: 1.08rem;
+  color: rgba(255, 255, 255, 0.75);
+  max-width: 46ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.9rem;
+  margin-top: 2rem;
+}
+
+.hero__contacts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-top: 1.7rem;
+}
+
+.hero__contact-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.86rem;
+  font-weight: 600;
+  font-family: var(--font-display);
+  color: rgba(255, 255, 255, 0.82);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  padding: 0.55rem 0.95rem;
+  border-radius: 999px;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.hero__contact-chip:hover {
+  border-color: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.hero__contact-chip--wa {
+  color: #b8f5cf;
+  border-color: rgba(37, 211, 102, 0.35);
+  background: rgba(37, 211, 102, 0.1);
+}
+
+.hero__contact-chip--wa:hover {
+  border-color: rgba(37, 211, 102, 0.6);
+  background: rgba(37, 211, 102, 0.18);
+}
+
+/* Visual */
+
+.hero__visual {
+  position: relative;
+}
+
+.hero__image-frame {
+  position: relative;
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--shadow-lg);
+  transform: rotate(1.5deg);
+}
+
+.hero__image-frame img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.hero__image-glow {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(200deg, rgba(47, 128, 237, 0.18), transparent 45%);
+  pointer-events: none;
+}
+
+.hero__float-card {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--white);
+  background: rgba(10, 23, 48, 0.88);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  padding: 0.6rem 0.95rem;
+  border-radius: 14px;
+  box-shadow: var(--shadow-md);
+  backdrop-filter: blur(8px);
+  z-index: 2;
+}
+
+.hero__float-card:nth-of-type(1) {
+  top: 8%;
+  left: -4%;
+}
+
+.hero__float-card:nth-of-type(2) {
+  top: 44%;
+  right: -5%;
+}
+
+.hero__float-card:nth-of-type(3) {
+  bottom: 6%;
+  left: 2%;
+}
+
+.hero__float-icon {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: linear-gradient(135deg, var(--blue-500), var(--blue-700));
+  flex-shrink: 0;
+}
+
+.hero__float-card:nth-of-type(2) .hero__float-icon {
+  background: linear-gradient(135deg, var(--orange-400), var(--red-600));
+}
+
+.hero__float-card:nth-of-type(3) .hero__float-icon {
+  background: linear-gradient(135deg, var(--green-500), #0f8a52);
+}
+
+.hero__spark {
+  position: absolute;
+  color: var(--yellow-400);
+  opacity: 0.85;
+}
+
+.hero__spark--1 {
+  top: 2%;
+  right: 8%;
+}
+
+.hero__spark--2 {
+  bottom: 16%;
+  left: -6%;
+  color: var(--sky-400);
+}
+
+/* Marquee */
+
+.hero__marquee {
+  position: relative;
+  z-index: 1;
+  border-top: 1px solid rgba(255, 255, 255, 0.09);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.09);
+  background: rgba(5, 11, 29, 0.6);
+  overflow: hidden;
+  padding: 0.85rem 0;
+}
+
+.hero__marquee-track {
+  display: flex;
+  gap: 2.6rem;
+  width: max-content;
+  animation: marquee 30s linear infinite;
+}
+
+.hero__marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  white-space: nowrap;
+}
+
+.hero__marquee-item svg {
+  color: var(--blue-400);
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (min-width: 900px) {
+  .hero {
+    padding-top: 9.5rem;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 3.5rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero__marquee-track {
+    animation: none;
+  }
+}

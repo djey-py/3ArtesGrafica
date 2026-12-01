@@ -1,0 +1,194 @@
+/* ============================================================
+   Impressão de provas escolares
+   ============================================================ */
+
+.school__header {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  margin-bottom: clamp(2.4rem, 5vw, 3.4rem);
+}
+
+.school__kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--blue-600);
+  background: rgba(21, 101, 224, 0.09);
+  border: 1px solid rgba(21, 101, 224, 0.22);
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  margin-bottom: 1.2rem;
+}
+
+.school__title {
+  font-size: clamp(1.8rem, 4.4vw, 2.7rem);
+  font-weight: 800;
+  color: var(--ink-900);
+}
+
+.school__text {
+  margin-top: 1rem;
+  font-size: 1.05rem;
+  color: var(--ink-500);
+  max-width: 52ch;
+}
+
+.school__cta {
+  margin-top: 1.7rem;
+}
+
+.school__media {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  border: 1px solid var(--paper-200);
+}
+
+.school__media img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.school__prices-heading {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--ink-900);
+  margin-bottom: 1.4rem;
+}
+
+.school__prices-heading svg {
+  color: var(--blue-600);
+}
+
+.school__grid {
+  display: grid;
+  gap: 1.2rem;
+}
+
+/* Cartões de preços */
+
+.price-card {
+  height: 100%;
+  background: var(--white);
+  border: 1px solid var(--paper-200);
+  border-radius: var(--radius-md);
+  padding: 1.4rem 1.5rem 1.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.price-card--featured {
+  border: 2px solid rgba(21, 101, 224, 0.5);
+  box-shadow: var(--shadow-blue);
+  position: relative;
+}
+
+.price-card__title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink-900);
+}
+
+.price-card__condition {
+  margin-top: 0.5rem;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--blue-600);
+  background: rgba(21, 101, 224, 0.07);
+  border-radius: 10px;
+  padding: 0.5rem 0.7rem;
+}
+
+.price-card__table {
+  margin-top: 1rem;
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.price-card__table th {
+  text-align: left;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-300);
+  padding: 0.45rem 0;
+  border-bottom: 2px solid var(--paper-200);
+}
+
+.price-card__table th:last-child {
+  text-align: right;
+}
+
+.price-card__table td {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--paper-100);
+  font-size: 0.94rem;
+  color: var(--ink-700);
+}
+
+.price-card__table tr:last-child td {
+  border-bottom: none;
+}
+
+.price-card__value {
+  text-align: right;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--ink-900);
+  white-space: nowrap;
+}
+
+.price-card--featured .price-card__value {
+  color: var(--blue-600);
+}
+
+/* Aviso sobre condições */
+
+.school__warning {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.8rem;
+  margin-top: 1.6rem;
+  background: #fff8e6;
+  border: 1px solid rgba(249, 196, 64, 0.55);
+  border-radius: var(--radius-md);
+  padding: 1.1rem 1.25rem;
+  font-size: 0.92rem;
+  color: #6b5310;
+}
+
+.school__warning svg {
+  flex-shrink: 0;
+  margin-top: 0.15rem;
+  color: var(--orange-400);
+}
+
+.school__warning strong {
+  font-family: var(--font-display);
+}
+
+.school__confirm {
+  margin-top: 1.2rem;
+  display: flex;
+}
+
+@media (min-width: 760px) {
+  .school__header {
+    grid-template-columns: 1.1fr 0.9fr;
+    gap: 3rem;
+  }
+
+  .school__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
