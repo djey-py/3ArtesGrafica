@@ -1,0 +1,284 @@
+/* ============================================================
+   Gráfica SubliRápida — Estilos globais
+   ============================================================ */
+
+:root {
+  /* Base */
+  --bg: #0a0f1e;
+  --bg-soft: #0f1630;
+  --surface: #131b38;
+  --surface-2: #1a2348;
+  --line: rgba(255, 255, 255, 0.09);
+
+  /* Texto */
+  --text: #f4f6ff;
+  --text-muted: #a8b1cf;
+  --text-dark: #101528;
+
+  /* Marca — gradientes vibrantes */
+  --brand-1: #7c3aed; /* violeta */
+  --brand-2: #ec4899; /* magenta */
+  --brand-3: #f97316; /* laranja */
+  --brand-cyan: #22d3ee;
+  --grad-brand: linear-gradient(120deg, var(--brand-1) 0%, var(--brand-2) 55%, var(--brand-3) 100%);
+  --grad-cyan: linear-gradient(120deg, #06b6d4, #3b82f6);
+  --grad-warm: linear-gradient(120deg, var(--brand-2), var(--brand-3));
+
+  /* WhatsApp */
+  --wa: #25d366;
+  --wa-dark: #128c7e;
+
+  /* Layout */
+  --container: 1180px;
+  --radius: 20px;
+  --radius-sm: 14px;
+  --shadow: 0 18px 50px rgba(3, 6, 20, 0.45);
+  --shadow-soft: 0 10px 30px rgba(3, 6, 20, 0.28);
+  --header-h: 76px;
+
+  /* Tipografia */
+  --font-head: 'Sora', system-ui, sans-serif;
+  --font-body: 'Inter', system-ui, sans-serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 12px);
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: none;
+  background: none;
+  color: inherit;
+}
+
+ul {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-head);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--brand-cyan);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+.skip-link {
+  position: absolute;
+  top: -60px;
+  left: 16px;
+  z-index: 300;
+  background: var(--brand-1);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 0 0 10px 10px;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 0;
+}
+
+/* ---------- Layout ---------- */
+.container {
+  width: min(var(--container), calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.section {
+  padding: 88px 0;
+  position: relative;
+}
+
+.section--light {
+  background: #f5f6fc;
+  color: var(--text-dark);
+}
+
+.section--light .section__subtitle {
+  color: #5b6480;
+}
+
+/* ---------- Título de secção ---------- */
+.section-head {
+  text-align: center;
+  max-width: 760px;
+  margin: 0 auto 52px;
+}
+
+.section-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  padding: 8px 16px;
+  border-radius: 999px;
+  background: rgba(124, 58, 237, 0.14);
+  color: #c4b5fd;
+  border: 1px solid rgba(124, 58, 237, 0.35);
+  margin-bottom: 18px;
+}
+
+.section--light .section-kicker {
+  background: rgba(124, 58, 237, 0.1);
+  color: var(--brand-1);
+  border-color: rgba(124, 58, 237, 0.25);
+}
+
+.section-title {
+  font-size: clamp(1.7rem, 3.6vw, 2.6rem);
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.section-title .grad-text {
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.section--light .section-title .grad-text {
+  background: linear-gradient(120deg, var(--brand-1), var(--brand-2));
+  -webkit-background-clip: text;
+  background-clip: text;
+}
+
+.section__subtitle {
+  font-size: 1.03rem;
+  color: var(--text-muted);
+}
+
+/* ---------- Botões ---------- */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 28px;
+  border-radius: 999px;
+  font-weight: 700;
+  font-size: 0.98rem;
+  font-family: var(--font-head);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease,
+    border-color 0.25s ease;
+  will-change: transform;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn:active {
+  transform: translateY(-1px);
+}
+
+.btn--primary {
+  background: var(--grad-brand);
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(124, 58, 237, 0.35);
+}
+
+.btn--primary:hover {
+  box-shadow: 0 18px 38px rgba(124, 58, 237, 0.5);
+}
+
+.btn--wa {
+  background: var(--wa);
+  color: #06281a;
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.32);
+}
+
+.btn--wa:hover {
+  background: #2ee56d;
+  box-shadow: 0 18px 38px rgba(37, 211, 102, 0.45);
+}
+
+.btn--ghost {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text);
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+}
+
+.btn--ghost:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.btn--dark {
+  background: var(--text-dark);
+  color: #fff;
+}
+
+.btn--sm {
+  padding: 11px 20px;
+  font-size: 0.9rem;
+}
+
+/* ---------- Utilitários ---------- */
+.grad-text {
+  background: var(--grad-brand);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.no-scroll {
+  overflow: hidden;
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .section-head {
+    margin-bottom: 36px;
+  }
+
+  .container {
+    width: min(var(--container), calc(100% - 32px));
+  }
+}

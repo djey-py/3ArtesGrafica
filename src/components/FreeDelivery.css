@@ -1,0 +1,136 @@
+.delivery {
+  background: linear-gradient(180deg, #0c1226, var(--bg));
+}
+
+.delivery__panel {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr);
+  gap: 52px;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(37, 211, 102, 0.1), rgba(34, 211, 238, 0.06) 45%, rgba(124, 58, 237, 0.12));
+  border: 1.5px solid rgba(37, 211, 102, 0.35);
+  border-radius: 30px;
+  padding: 44px;
+  box-shadow: 0 24px 60px rgba(3, 6, 20, 0.45);
+}
+
+.delivery__visual {
+  position: relative;
+}
+
+.delivery__img {
+  width: 100%;
+  height: 340px;
+  object-fit: cover;
+  border-radius: 22px;
+  box-shadow: var(--shadow-soft);
+}
+
+.delivery__route {
+  position: absolute;
+  top: 18px;
+  left: 18px;
+  right: 18px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  z-index: 2;
+}
+
+.delivery__pin {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  box-shadow: var(--shadow-soft);
+}
+
+.delivery__pin--origin {
+  background: var(--grad-brand);
+}
+
+.delivery__pin--dest {
+  background: var(--wa);
+  color: #06281a;
+}
+
+.delivery__line {
+  flex: 1;
+  height: 3px;
+  border-radius: 999px;
+  background: repeating-linear-gradient(
+    90deg,
+    rgba(255, 255, 255, 0.75) 0 12px,
+    transparent 12px 22px
+  );
+}
+
+.delivery__badge {
+  position: absolute;
+  bottom: 16px;
+  left: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  background: rgba(10, 15, 30, 0.88);
+  border: 1px solid rgba(37, 211, 102, 0.5);
+  color: #bbf7d0;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 0.85rem;
+  padding: 10px 16px;
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+}
+
+.delivery__text {
+  color: var(--text-muted);
+  font-size: 1.03rem;
+  margin-bottom: 22px;
+}
+
+.delivery__points {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.delivery__points li {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #d1fae5;
+}
+
+.delivery__points svg {
+  color: var(--wa);
+  flex-shrink: 0;
+}
+
+@media (max-width: 960px) {
+  .delivery__panel {
+    grid-template-columns: 1fr;
+    padding: 28px;
+    gap: 34px;
+  }
+
+  .delivery__img {
+    height: 260px;
+  }
+}
+
+@media (max-width: 560px) {
+  .delivery__panel {
+    padding: 20px;
+    border-radius: 22px;
+  }
+
+  .delivery__copy .btn {
+    width: 100%;
+  }
+}
