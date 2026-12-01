@@ -4,6 +4,12 @@ Website premium e responsivo da **Gráfica SubliRápida** (Maianga, Luanda — A
 personalização de almofadas, canecas, relógios, carteiras e porta-chaves, com
 conversão de encomendas via WhatsApp.
 
+## Links
+
+- **Website publicado (Vercel):** https://grafica-sublirapida.vercel.app
+- **Código (GitHub):** https://github.com/djey-py/3ArtesGrafica/tree/grafica-sublirapida
+- **WhatsApp:** [+244 929 782 471](https://wa.me/244929782471)
+
 ## Stack
 
 - React 18 + Vite
