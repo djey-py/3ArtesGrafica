@@ -3229,3 +3229,10 @@ footer {
 .hero h1 .orange {
   color: #d65c32;
 }
+
+.slider-controls > button:disabled {
+  opacity: 0.35;
+  cursor: default;
+  background: transparent;
+  color: inherit;
+}

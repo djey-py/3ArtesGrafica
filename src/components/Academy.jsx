@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useRef, useState } from "react";
 import {
   GraduationCap,
   ArrowLeft,
@@ -14,6 +14,16 @@ import { Eyebrow, Button, Art, Reveal, WhatsAppButton } from "./UI";
 import { courses, otherCourses } from "../data";
 export default function Academy({ onEnroll }) {
   const swiper = useRef(null);
+  const [navigation, setNavigation] = useState({
+    previous: false,
+    next: false,
+  });
+  function updateNavigation(s) {
+    setNavigation({
+      previous: !s.isBeginning && !s.isLocked,
+      next: !s.isEnd && !s.isLocked,
+    });
+  }
   return (
     <>
       <section className="academy-intro section" id="academia">
@@ -88,12 +98,14 @@ export default function Academy({ onEnroll }) {
               <div className="slider-controls">
                 <button
                   aria-label="Formação anterior"
+                  disabled={!navigation.previous}
                   onClick={() => swiper.current?.slidePrev()}
                 >
                   <ArrowLeft size={19} />
                 </button>
                 <button
                   aria-label="Próxima formação"
+                  disabled={!navigation.next}
                   onClick={() => swiper.current?.slideNext()}
                 >
                   <ArrowRight size={19} />
@@ -102,7 +114,14 @@ export default function Academy({ onEnroll }) {
             </div>
           </Reveal>
           <Swiper
-            onSwiper={(s) => (swiper.current = s)}
+            onSwiper={(s) => {
+              swiper.current = s;
+              updateNavigation(s);
+            }}
+            onSlideChange={updateNavigation}
+            onResize={updateNavigation}
+            onLock={updateNavigation}
+            onUnlock={updateNavigation}
             modules={[A11y, Keyboard, Pagination]}
             keyboard={{ enabled: true, onlyInViewport: true }}
             pagination={{ clickable: true }}

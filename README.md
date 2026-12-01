@@ -57,3 +57,13 @@ Os testes Playwright usam Chromium distribuído pelo npm (`@sparticuz/chromium`)
 `npm test`: 12 testes, distribuídos por desktop (1440×1000) e mobile (390×844). Incluem navegação, recursos sem falhas HTTP locais, erros JavaScript, imagens, preços, destinos/mensagens WhatsApp, validação e envio do formulário com `window.open` intercetado (nenhuma mensagem real enviada), privacidade dos dados de pagamento, filtros, ampliação, carrossel, overflow a 320/375/390/768/1024/1440 px e axe WCAG 2/2.1 A/AA. Os testes não garantem conformidade integral de acessibilidade nem verificam titularidade dos contactos externos.
 
 `npm audit`: zero vulnerabilidades na validação realizada em 1 de dezembro de 2026.
+
+## SEO e publicação
+
+O build inclui pré-renderização (`scripts/prerender.mjs`) de todo o conteúdo para HTML, hidratação React no browser, canonical, Open Graph, sitemap e robots. O conteúdo mantém-se legível antes de o JavaScript carregar.
+
+Projeto Vercel: `hn-indesigner-creative`, configurado com Vite, `npm ci`, `npm run build` e `dist`.
+
+Domínio de produção atribuído: https://hn-indesigner-creative.vercel.app/
+
+A integração GitHub recusou a criação do novo repositório `hn-indesigner-creative` (`Resource not accessible by integration`). Até ser concedida essa permissão, o código está em https://github.com/djey-py/3ArtesGrafica/tree/arena/e388b0dc-3artesgrafica e a Vercel está ligada a esse repositório. O deploy de produção desta entrega é realizado explicitamente a partir dessa branch, sem alterar `main`. A criação/importação do repositório com o nome solicitado continua pendente de permissão.

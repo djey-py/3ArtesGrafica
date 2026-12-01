@@ -62,8 +62,8 @@ export function Reveal({ children, className = "", delay = 0 }) {
   return (
     <motion.div
       className={className}
-      initial={reduced ? false : { opacity: 0, y: 18 }}
-      whileInView={{ opacity: 1, y: 0 }}
+      initial={false}
+      whileInView={reduced ? undefined : { y: [12, 0] }}
       viewport={{ once: true, amount: 0.08 }}
       transition={{ duration: 0.5, delay }}
     >

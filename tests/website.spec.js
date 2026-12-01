@@ -6,6 +6,9 @@ test("renderização, navegação e recursos sem erros", async ({
 }, testInfo) => {
   const errors = [];
   page.on("pageerror", (e) => errors.push(e.message));
+  page.on("console", (message) => {
+    if (message.type() === "error") errors.push(message.text());
+  });
   const bad = [];
   page.on("response", (r) => {
     if (r.url().includes("127.0.0.1") && r.status() >= 400) bad.push(r.url());
