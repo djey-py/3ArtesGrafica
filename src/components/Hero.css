@@ -1,0 +1,365 @@
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--roxo-gradient);
+  padding: 120px 0 90px;
+}
+
+/* ---------- Fundo ---------- */
+.hero__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.hero__glow {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(90px);
+  opacity: 0.55;
+}
+
+.hero__glow--yellow {
+  width: 520px;
+  height: 520px;
+  background: var(--amarelo);
+  top: -140px;
+  right: -80px;
+  opacity: 0.3;
+}
+
+.hero__glow--purple {
+  width: 600px;
+  height: 600px;
+  background: #b300b3;
+  bottom: -220px;
+  left: -160px;
+}
+
+.hero__grid {
+  position: absolute;
+  inset: 0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, #000 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(ellipse 80% 60% at 50% 40%, #000 30%, transparent 75%);
+}
+
+/* ---------- Conteúdo ---------- */
+.hero__inner {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 40px;
+  align-items: center;
+  width: 100%;
+}
+
+.hero__content {
+  max-width: 620px;
+}
+
+.hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.hero__eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--amarelo);
+  box-shadow: 0 0 0 4px rgba(247, 196, 0, 0.25);
+}
+
+.hero__title {
+  margin-top: 26px;
+  font-size: clamp(2.4rem, 5.4vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  color: #fff;
+}
+
+.hero__title-accent {
+  color: var(--amarelo);
+  position: relative;
+}
+
+.hero__subtitle {
+  margin-top: 24px;
+  font-size: 1.16rem;
+  color: rgba(255, 255, 255, 0.85);
+  max-width: 540px;
+}
+
+.hero__buttons {
+  margin-top: 38px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.hero__signature {
+  margin-top: 34px;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  color: var(--amarelo);
+}
+
+/* ---------- Composição visual ---------- */
+.hero__visual {
+  position: relative;
+  height: 560px;
+  min-height: 480px;
+}
+
+.hero__visual-bg {
+  position: absolute;
+  inset: 8% 6% 8% 6%;
+  border-radius: 48px;
+  background: linear-gradient(150deg, rgba(255, 255, 255, 0.14), rgba(247, 196, 0, 0.1));
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 30px 80px rgba(45, 0, 45, 0.4);
+  backdrop-filter: blur(6px);
+}
+
+.hero__float {
+  position: absolute;
+  margin: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #fff;
+  box-shadow: 0 20px 45px rgba(20, 0, 20, 0.4);
+  border: 3px solid #fff;
+  will-change: transform;
+}
+
+.hero__float img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero__float figcaption {
+  position: absolute;
+  bottom: 8px;
+  left: 8px;
+  right: 8px;
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--roxo);
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 8px;
+  padding: 3px 6px;
+  letter-spacing: 0.02em;
+}
+
+/* Posições das "telas" flutuantes */
+.hero__float--1 {
+  width: 190px;
+  height: 126px;
+  top: 8%;
+  left: 4%;
+  transform: rotate(-6deg);
+  z-index: 3;
+}
+
+.hero__float--2 {
+  width: 175px;
+  height: 200px;
+  top: 12%;
+  right: 2%;
+  transform: rotate(5deg);
+  z-index: 2;
+}
+
+.hero__float--3 {
+  width: 130px;
+  height: 130px;
+  top: 34%;
+  left: -4%;
+  transform: rotate(8deg);
+  z-index: 4;
+}
+
+.hero__float--4 {
+  width: 120px;
+  height: 190px;
+  top: 40%;
+  right: 6%;
+  transform: rotate(-5deg);
+  z-index: 2;
+}
+
+.hero__float--5 {
+  width: 140px;
+  height: 175px;
+  bottom: 10%;
+  left: 12%;
+  transform: rotate(4deg);
+  z-index: 3;
+}
+
+.hero__float--6 {
+  width: 100px;
+  height: 130px;
+  bottom: 14%;
+  right: 16%;
+  transform: rotate(-8deg);
+  z-index: 4;
+}
+
+/* ---------- Indicador de scroll ---------- */
+.hero__scroll {
+  position: absolute;
+  bottom: 26px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.75rem;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+}
+
+.hero__scroll-line {
+  width: 1.5px;
+  height: 46px;
+  background: linear-gradient(to bottom, rgba(255, 255, 255, 0.7), transparent);
+  animation: scrollPulse 2s infinite;
+}
+
+@keyframes scrollPulse {
+  0% {
+    transform: scaleY(0.2);
+    transform-origin: top;
+    opacity: 0.3;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(0.2);
+    transform-origin: bottom;
+    opacity: 0.3;
+  }
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 1024px) {
+  .hero__visual {
+    height: 460px;
+  }
+  .hero__float--1 {
+    width: 150px;
+    height: 100px;
+  }
+  .hero__float--2 {
+    width: 140px;
+    height: 160px;
+  }
+  .hero__float--3 {
+    width: 100px;
+    height: 100px;
+  }
+  .hero__float--4 {
+    width: 96px;
+    height: 150px;
+  }
+  .hero__float--5 {
+    width: 110px;
+    height: 140px;
+  }
+  .hero__float--6 {
+    width: 84px;
+    height: 104px;
+  }
+}
+
+@media (max-width: 860px) {
+  .hero {
+    padding: 110px 0 70px;
+  }
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+  .hero__visual {
+    order: -1;
+    height: 400px;
+    min-height: 340px;
+  }
+  .hero__scroll {
+    display: none;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero__visual {
+    height: 340px;
+  }
+  .hero__float {
+    border-width: 2px;
+  }
+  .hero__float--1 {
+    width: 118px;
+    height: 78px;
+    top: 6%;
+  }
+  .hero__float--2 {
+    width: 112px;
+    height: 126px;
+    top: 8%;
+  }
+  .hero__float--3 {
+    width: 84px;
+    height: 84px;
+    top: 28%;
+    left: 0;
+  }
+  .hero__float--4 {
+    width: 76px;
+    height: 120px;
+    top: 32%;
+  }
+  .hero__float--5 {
+    width: 90px;
+    height: 110px;
+    bottom: 8%;
+  }
+  .hero__float--6 {
+    width: 70px;
+    height: 92px;
+    bottom: 10%;
+  }
+  .hero__buttons .btn {
+    width: 100%;
+  }
+}

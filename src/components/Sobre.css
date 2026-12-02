@@ -1,0 +1,68 @@
+.sobre {
+  background: var(--superficie);
+}
+
+.sobre__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.sobre__desc {
+  margin-bottom: 30px;
+}
+
+/* ---------- Valores ---------- */
+.sobre__values {
+  display: grid;
+  gap: 18px;
+}
+
+.sobre__value {
+  display: flex;
+  gap: 18px;
+  padding: 22px 24px;
+  border-radius: var(--radius-md);
+  background: var(--superficie-suave);
+  border: 1px solid var(--borda-suave);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.sobre__value:hover {
+  transform: translateX(8px);
+  box-shadow: var(--sombra-md);
+}
+
+.sobre__value-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  border-radius: 14px;
+  background: var(--roxo-gradient);
+  color: #fff;
+  flex-shrink: 0;
+  box-shadow: var(--sombra-roxo);
+}
+
+.sobre__value h3 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--texto);
+  margin-bottom: 6px;
+}
+
+.sobre__value p {
+  font-size: 0.9rem;
+  color: var(--texto-suave);
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 900px) {
+  .sobre__grid {
+    grid-template-columns: 1fr;
+    gap: 44px;
+  }
+}

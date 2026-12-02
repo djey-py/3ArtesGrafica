@@ -1,0 +1,174 @@
+.veiculos {
+  background: var(--superficie);
+}
+
+.veiculos__grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 56px;
+  align-items: center;
+}
+
+.veiculos__points {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin: 28px 0 34px;
+}
+
+.veiculos__points li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 500;
+  color: var(--texto);
+}
+
+.veiculos__points svg {
+  color: var(--roxo);
+  flex-shrink: 0;
+}
+
+/* ---------- Before / After ---------- */
+.veiculos__visual {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.beforeafter {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--sombra-lg);
+  cursor: ew-resize;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: pan-y;
+}
+
+.beforeafter__img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.beforeafter__after {
+  position: absolute;
+  inset: 0;
+}
+
+.beforeafter__tag {
+  position: absolute;
+  top: 16px;
+  padding: 7px 16px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  z-index: 3;
+}
+
+.beforeafter__tag--before {
+  left: 16px;
+  background: rgba(45, 0, 45, 0.72);
+  color: #fff;
+}
+
+.beforeafter__tag--after {
+  right: 16px;
+  background: var(--amarelo);
+  color: var(--roxo-escuro);
+}
+
+.beforeafter__divider {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: #fff;
+  z-index: 4;
+  transform: translateX(-50%);
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.3);
+}
+
+.beforeafter__handle {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--roxo);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 20px rgba(45, 0, 45, 0.4);
+}
+
+.veiculos__note {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.85rem;
+  color: var(--texto-suave);
+  justify-content: center;
+}
+
+.veiculos__note svg {
+  color: var(--roxo);
+}
+
+/* ---------- Galeria ---------- */
+.veiculos__gallery {
+  margin-top: 64px;
+}
+
+.veiculos__slide {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+  box-shadow: var(--sombra-md);
+}
+
+.veiculos__slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.veiculos__slide:hover img {
+  transform: scale(1.07);
+}
+
+.veiculos__slide-caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 16px 18px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #fff;
+  background: linear-gradient(to top, rgba(45, 0, 45, 0.85), transparent);
+}
+
+/* ---------- Responsividade ---------- */
+@media (max-width: 900px) {
+  .veiculos__grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  .veiculos__gallery {
+    margin-top: 44px;
+  }
+}
