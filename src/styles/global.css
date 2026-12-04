@@ -79,7 +79,29 @@ body {
 
 img {
   max-width: 100%;
+  width: auto;
+  height: auto;
   display: block;
+}
+
+/* Safety net: images never expand beyond their parent container */
+.swiper,
+.swiper-slide,
+.swiper-wrapper,
+.cartoes__slide,
+.cartoes__card,
+.portfolio__item,
+.produto-card__media,
+.service-card__media,
+.expositor-card,
+.bandeira-card,
+.veiculos__slide,
+.identidade__mock,
+.hero__float,
+figure,
+.hero__visual,
+.cartoes__visual {
+  overflow: hidden;
 }
 
 a {
