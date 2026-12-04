@@ -6,37 +6,37 @@ import './Hero.css'
 // Mockups que flutuam na composição do hero
 const FLOATERS = [
   {
-    image: '/images/custom-printed-pvc-business-cards-mockup-4.jpg',
+    image: '/images/brand-cards-pvc.jpg',
     label: 'Cartões PVC',
     className: 'hero__float hero__float--1',
     delay: 0.1,
   },
   {
-    image: '/images/custom-printed-t-shirts-branded-apparel--1.jpg',
+    image: '/images/brand-tshirts.jpg',
     label: 'T-shirts',
     className: 'hero__float hero__float--2',
     delay: 0.25,
   },
   {
-    image: '/images/custom-printed-hats-caps-branded-promoti-1.jpg',
+    image: '/images/brand-hats.jpg',
     label: 'Chapéus',
     className: 'hero__float hero__float--3',
     delay: 0.18,
   },
   {
-    image: '/images/teardrop-flag-beach-flag-outdoor-adverti-5.jpg',
+    image: '/images/brand-bandeiras.jpg',
     label: 'Bandeira gota',
     className: 'hero__float hero__float--4',
     delay: 0.35,
   },
   {
-    image: '/images/promotional-display-stand-exhibitor-trad-5.jpg',
+    image: '/images/brand-expositores.jpg',
     label: 'Expositor',
     className: 'hero__float hero__float--5',
     delay: 0.3,
   },
   {
-    image: '/images/custom-printed-thermos-flask-insulated-b-2.jpg',
+    image: '/images/brand-thermos.jpg',
     label: 'Garrafa térmica',
     className: 'hero__float hero__float--6',
     delay: 0.4,

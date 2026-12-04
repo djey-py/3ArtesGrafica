@@ -48,13 +48,13 @@ export default function IdentidadeVisual() {
           >
             <div className="identidade__composition">
               <div className="identidade__mock identity-mock--card">
-                <img src="/images/branding-identity-design-mockup-logo-pre-1.jpg" alt="" loading="lazy" />
+                <img src="/images/brand-identidade.jpg" alt="" loading="lazy" />
               </div>
               <div className="identidade__mock identity-mock--shirt">
-                <img src="/images/custom-printed-t-shirts-branded-apparel--1.jpg" alt="" loading="lazy" />
+                <img src="/images/brand-tshirts.jpg" alt="" loading="lazy" />
               </div>
               <div className="identidade__mock identity-mock--van">
-                <img src="/images/vehicle-wrap-advertising-van-commercial--3.jpg" alt="" loading="lazy" />
+                <img src="/images/brand-van.jpg" alt="" loading="lazy" />
               </div>
               <div className="identidade__logo-badge" aria-hidden="true">
                 <span>K</span>

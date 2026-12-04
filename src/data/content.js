@@ -52,7 +52,7 @@ export const SERVICES = [
     id: 'identidade',
     title: 'Identidade Visual e Branding',
     icon: 'Palette',
-    image: '/images/branding-identity-design-mockup-logo-pre-1.jpg',
+    image: '/images/brand-identidade.jpg',
     description:
       'Criamos identidades visuais que transmitem confiança, profissionalismo e personalidade à sua marca.',
     items: [
@@ -67,7 +67,7 @@ export const SERVICES = [
     id: 'comunicacao',
     title: 'Comunicação Visual e Publicidade',
     icon: 'Megaphone',
-    image: '/images/promotional-display-stand-exhibitor-trad-1.jpg',
+    image: '/images/brand-expositores.jpg',
     description:
       'Suportes publicitários de impacto para que a sua marca seja vista em qualquer espaço, evento ou viatura.',
     items: [
@@ -84,7 +84,7 @@ export const SERVICES = [
     id: 'vestuario',
     title: 'Personalização de Vestuário',
     icon: 'Shirt',
-    image: '/images/custom-printed-t-shirts-branded-apparel--1.jpg',
+    image: '/images/brand-tshirts.jpg',
     description:
       'Vestuário personalizado com a identidade da sua marca, ideal para equipas, campanhas e eventos.',
     items: [
@@ -99,7 +99,7 @@ export const SERVICES = [
     id: 'corporativo',
     title: 'Materiais Corporativos',
     icon: 'Briefcase',
-    image: '/images/custom-printed-pvc-business-cards-mockup-1.jpg',
+    image: '/images/brand-cards-pvc.jpg',
     description:
       'Materiais corporativos personalizados para valorizar a imagem da sua empresa no dia a dia.',
     items: [
@@ -124,7 +124,7 @@ export const EXPOSITOR_FEATURES = [
 export const EXPOSITOR_SCENARIOS = [
   {
     title: 'Lojas',
-    image: '/images/promotional-display-stand-exhibitor-trad-2.jpg',
+    image: '/images/brand-expositores.jpg',
   },
   {
     title: 'Stands comerciais',
@@ -148,7 +148,7 @@ export const EXPOSITOR_SCENARIOS = [
 export const VEHICLE_SHOWCASE = [
   {
     title: 'Carrinha comercial envelopada',
-    image: '/images/vehicle-wrap-advertising-van-commercial--1.jpg',
+    image: '/images/brand-van.jpg',
   },
   {
     title: 'Viaturas empresariais',
@@ -156,7 +156,7 @@ export const VEHICLE_SHOWCASE = [
   },
   {
     title: 'Aplicações gráficas nas laterais',
-    image: '/images/vehicle-wrap-advertising-van-commercial--2.webp',
+    image: '/images/vehicle-wrap-advertising-van-commercial--1.jpg',
   },
   {
     title: 'Identidade visual em veículos',
@@ -184,7 +184,7 @@ export const FLAG_BASES = [
 ]
 
 export const FLAG_SCENARIOS = [
-  { title: 'Em eventos', image: '/images/teardrop-flag-beach-flag-outdoor-adverti-1.jpg' },
+  { title: 'Em eventos', image: '/images/brand-bandeiras.jpg' },
   { title: 'Frente de lojas', image: '/images/teardrop-flag-beach-flag-outdoor-adverti-2.jpg' },
   { title: 'Em stands', image: '/images/teardrop-flag-beach-flag-outdoor-adverti-3.jpg' },
   { title: 'Espaços exteriores', image: '/images/teardrop-flag-beach-flag-outdoor-adverti-4.jpg' },
@@ -193,7 +193,7 @@ export const FLAG_SCENARIOS = [
 
 // Cartões de visita PVC
 export const CARD_SHOWCASE = [
-  { title: 'Design minimalista', image: '/images/custom-printed-pvc-business-cards-mockup-2.jpg' },
+  { title: 'Design minimalista', image: '/images/brand-cards-pvc.jpg' },
   { title: 'Design empresarial', image: '/images/custom-printed-pvc-business-cards-mockup-3.jpg' },
   { title: 'Identidade visual moderna', image: '/images/custom-printed-pvc-business-cards-mockup-4.jpg' },
   { title: 'Composições gráficas', image: '/images/custom-printed-pvc-business-cards-mockup-5.jpg' },
@@ -205,49 +205,49 @@ export const PRODUCTS = [
     id: 'chapeus',
     title: 'Chapéus personalizados',
     desc: 'Chapéus com aplicação da identidade visual de marcas, empresas e eventos.',
-    image: '/images/custom-printed-hats-caps-branded-promoti-2.png',
+    image: '/images/brand-hats.jpg',
     wa: WA_MESSAGES.produtos,
   },
   {
     id: 'tshirts',
     title: 'T-shirts personalizadas',
     desc: 'Vestuário personalizado para empresas, campanhas, equipas e eventos.',
-    image: '/images/custom-printed-t-shirts-branded-apparel--2.jpg',
+    image: '/images/brand-tshirts.jpg',
     wa: WA_MESSAGES.produtos,
   },
   {
     id: 'polos',
     title: 'Polos personalizados',
     desc: 'Polos com identidade visual para uniformização de equipas e empresas.',
-    image: '/images/branded-polo-shirts-corporate-uniform-mo-1.jpg',
+    image: '/images/brand-polos.jpg',
     wa: WA_MESSAGES.produtos,
   },
   {
     id: 'capacetes',
     title: 'Capacetes de obra personalizados',
     desc: 'Capacetes personalizados para identificação visual e comunicação de marcas.',
-    image: '/images/custom-printed-safety-helmet-hard-hat-br-1.jpg',
+    image: '/images/brand-helmets.jpg',
     wa: WA_MESSAGES.produtos,
   },
   {
     id: 'agendas',
     title: 'Agendas personalizadas',
     desc: 'Agendas com identidade visual, nomes e elementos gráficos personalizados.',
-    image: '/images/custom-printed-notebook-journal-branded--3.jpg',
+    image: '/images/brand-notebooks.jpg',
     wa: WA_MESSAGES.produtos,
   },
   {
     id: 'lapiseiras',
     title: 'Lapiseiras personalizadas',
     desc: 'Materiais promocionais para empresas, eventos e campanhas.',
-    image: '/images/branded-pens-promotional-pen-custom-logo-2.jpg',
+    image: '/images/brand-pens.jpg',
     wa: WA_MESSAGES.produtos,
   },
   {
     id: 'garrafas',
     title: 'Garrafas térmicas personalizadas',
     desc: 'Garrafas com personalização visual para ofertas, empresas e brindes.',
-    image: '/images/custom-printed-thermos-flask-insulated-b-1.jpg',
+    image: '/images/brand-thermos.jpg',
     wa: WA_MESSAGES.produtos,
   },
 ]
@@ -268,49 +268,49 @@ export const PORTFOLIO_ITEMS = [
   {
     title: 'Identidade visual completa',
     category: 'Branding e identidade visual',
-    image: '/images/branding-identity-design-mockup-logo-pre-2.jpg',
+    image: '/images/brand-identidade.jpg',
     span: 'lg',
   },
   {
     title: 'Expositor para feira',
     category: 'Expositores',
-    image: '/images/promotional-display-stand-exhibitor-trad-1.jpg',
+    image: '/images/brand-expositores.jpg',
     span: 'sm',
   },
   {
     title: 'Carrinha envelopada',
     category: 'Envelopamento de viaturas',
-    image: '/images/vehicle-wrap-advertising-van-commercial--3.jpg',
+    image: '/images/brand-van.jpg',
     span: 'sm',
   },
   {
     title: 'Cartão de visita PVC',
     category: 'Cartões PVC',
-    image: '/images/custom-printed-pvc-business-cards-mockup-1.jpg',
+    image: '/images/brand-cards-pvc.jpg',
     span: 'lg',
   },
   {
     title: 'Uniforme da equipa',
     category: 'Vestuário personalizado',
-    image: '/images/custom-printed-t-shirts-branded-apparel--1.jpg',
+    image: '/images/brand-tshirts.jpg',
     span: 'sm',
   },
   {
     title: 'Bandeira gota em evento',
     category: 'Bandeiras publicitárias',
-    image: '/images/teardrop-flag-beach-flag-outdoor-adverti-1.jpg',
+    image: '/images/brand-bandeiras.jpg',
     span: 'sm',
   },
   {
     title: 'Kit corporativo',
     category: 'Materiais corporativos',
-    image: '/images/custom-printed-notebook-journal-branded--4.jpg',
+    image: '/images/brand-notebooks.jpg',
     span: 'lg',
   },
   {
     title: 'Chapéu de marca',
     category: 'Vestuário personalizado',
-    image: '/images/custom-printed-hats-caps-branded-promoti-1.jpg',
+    image: '/images/brand-hats.jpg',
     span: 'sm',
   },
 ]
