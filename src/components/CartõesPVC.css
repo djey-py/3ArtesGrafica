@@ -57,11 +57,14 @@
 }
 
 .cartoes__slide {
+  width: 100%;
   height: auto;
+  overflow: hidden;
 }
 
 .cartoes__card {
   position: relative;
+  width: 100%;
   border-radius: var(--radius-md);
   overflow: hidden;
   aspect-ratio: 4 / 3;
@@ -72,6 +75,7 @@
 .cartoes__card img {
   width: 100%;
   height: 100%;
+  max-width: 100%;
   object-fit: cover;
   transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
 }

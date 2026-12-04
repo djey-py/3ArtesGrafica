@@ -151,7 +151,7 @@ export default function Veiculos() {
             }}
           >
             {VEHICLE_SHOWCASE.map((v) => (
-              <SwiperSlide key={v.title}>
+              <SwiperSlide key={v.title} className="veiculos__swiper-slide">
                 <div className="veiculos__slide card-hover">
                   <img src={v.image} alt={`Mockup ilustrativo — ${v.title}`} loading="lazy" />
                   <div className="veiculos__slide-caption">{v.title}</div>

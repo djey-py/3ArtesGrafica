@@ -131,6 +131,12 @@
   margin-top: 64px;
 }
 
+.veiculos__swiper-slide {
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
 .veiculos__slide {
   position: relative;
   border-radius: var(--radius-md);

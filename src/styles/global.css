@@ -317,7 +317,7 @@ ul {
 /* ---------- Swiper theme ---------- */
 .swiper {
   width: 100%;
-  overflow: visible;
+  overflow: hidden;
 }
 
 .swiper-pagination-bullet {
